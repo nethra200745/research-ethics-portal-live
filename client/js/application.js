@@ -158,7 +158,7 @@ document.getElementById("applicationForm").addEventListener("submit", async func
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/applications/submit",
+            "https://research-ethics-portal-live.onrender.com/api/applications/submit", 
             {
                 method: "POST",
                 body: formData
