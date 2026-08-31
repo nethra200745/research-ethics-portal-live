@@ -15,7 +15,7 @@ async function loadApplications() {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/applications/all");
+        const response = await fetch("https://research-ethics-portal-live.onrender.com/api/applications/all");
         const applications = await response.json();
 
         tableBody.innerHTML = "";
@@ -123,8 +123,8 @@ async function updateStatus(applicationId, status) {
 
     try {
 
-        const response = await fetch(
-            "http://localhost:5000/api/member-secretary/update-status",
+        const response = await 
+            fetch("https://research-ethics-portal-live.onrender.com/api/chairperson/update-status",
             {
                 method: "PUT",
                 headers: {

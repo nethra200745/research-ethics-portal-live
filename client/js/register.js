@@ -113,7 +113,7 @@ registerForm.addEventListener(
             const response =
                 await fetch(
 
-                    "http://localhost:5000/api/users/register",
+                    "https://research-ethics-portal-live.onrender.com/api/users/register", 
 
                     {
 

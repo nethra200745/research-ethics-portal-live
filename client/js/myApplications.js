@@ -10,9 +10,9 @@ async function loadMyApplications() {
 
     try {
 
-        const response = await fetch(
-            `http://localhost:5000/api/applications/user/${userId}`
-        );
+        const response =
+            fetch(`https://research-ethics-portal-live.onrender.com/api/applications/user/${userId}`)
+        ;
 
         if (!response.ok) {
             throw new Error("Failed to fetch applications");

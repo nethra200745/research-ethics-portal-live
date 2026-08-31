@@ -13,7 +13,7 @@ const tableBody = document.getElementById("chairpersonTableBody");
 async function loadApplications() {
     try {
         const response = await fetch(
-            "http://localhost:5000/api/applications/all"
+            ("https://research-ethics-portal-live.onrender.com/api/applications/all")
         );
 
         if (!response.ok) {
@@ -127,8 +127,8 @@ async function updateStatus(applicationId, status) {
     if (!isConfirmed) return;
 
     try {
-        const response = await fetch(
-            "http://localhost:5000/api/chairperson/update-status",
+        const response =
+            fetch("https://research-ethics-portal-live.onrender.com/api/chairperson/update-status", 
             {
                 method: "PUT",
                 headers: {

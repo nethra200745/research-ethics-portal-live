@@ -12,7 +12,7 @@ const tableBody = document.getElementById("reviewerTableBody");
 
 async function loadApplications() {
     try {
-        const response = await fetch("http://localhost:5000/api/applications/all");
+        const response = await fetch("https://research-ethics-portal-live.onrender.com/api/applications/all")
 
         if (!response.ok) {
             throw new Error("Failed to fetch applications.");
@@ -131,8 +131,8 @@ async function updateStatus(applicationId, status) {
 
     try {
 
-        const response = await fetch(
-            "http://localhost:5000/api/reviewer/update-status",
+        const response = await
+            fetch("https://research-ethics-portal-live.onrender.com/api/reviewer/update-status",
             {
                 method: "PUT",
 

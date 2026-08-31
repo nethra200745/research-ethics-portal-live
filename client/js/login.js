@@ -8,8 +8,7 @@ loginForm.addEventListener("submit", async (e) => {
     const role = document.getElementById("role").value;
 
     try {
-        const response = await fetch("http://127.0.0.1:5000/api/users/login", {
-            method: "POST",
+        const response = await fetch("https://research-ethics-portal-live.onrender.com/api/users/login", {            method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
