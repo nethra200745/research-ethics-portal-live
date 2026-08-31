@@ -110,10 +110,8 @@ registerForm.addEventListener(
             // REGISTER USER
             // ========================================
 
-            const response =
-                await fetch(
-
-                    "https://research-ethics-portal-live.onrender.com/api/users/register", 
+            const response = await fetch(
+                "https://research-ethics-portal-live.onrender.com/api/users/register", 
 
                     {
 
