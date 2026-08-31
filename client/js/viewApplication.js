@@ -7,7 +7,7 @@ const applicationId = params.get("id");
 
 const applicationContainer = document.getElementById("applicationContainer");
 
-const BASE_URL = const BASE_URL = "https://research-ethics-portal-live.onrender.com";
+const BASE_URL = "https://research-ethics-portal-live.onrender.com";
 
 // Get logged in role
 const role = localStorage.getItem("role");
