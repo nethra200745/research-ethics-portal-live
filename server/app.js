@@ -4,11 +4,14 @@ const path = require("path");
 
 const app = express();
 
-// CORS for Render frontend
 app.use(cors({
-    origin: "https://research-ethics-portal-frontend.onrender.com",
-    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    credentials: true
+  origin: [
+    "http://localhost:5500",
+    "http://127.0.0.1:5500",
+    "https://research-ethics-portal-frontend.onrender.com"
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  credentials: true
 }));
 
 app.use(express.json());
