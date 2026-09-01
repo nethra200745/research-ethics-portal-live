@@ -76,7 +76,7 @@ for (let i = 2; i <= 10; i++) {
 // ========================================
 
 document.getElementById("applicationForm").addEventListener("submit", async function (e) {
-
+   console.log("✅ Submit button clicked");
     e.preventDefault();
 
     // Declaration
