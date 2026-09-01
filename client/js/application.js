@@ -114,6 +114,7 @@ document.getElementById("applicationForm").addEventListener("submit", async func
     // Form
     const form = document.getElementById("applicationForm");
     const formData = new FormData(form);
+    formData.append("user_id", loggedUser.id);
 
     // ----------------------------------------
     // Main Application Fields
